@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mikhail Aqeela Hassan | Web Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Mikhail Aqeela Hassan, SMK IDN Boarding School student and aspiring full-stack web developer building with HTML, CSS, and JavaScript."
+    />
+    <script>
+      if (localStorage.getItem('mikhail-theme') === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="wordmark">
+          <span class="wordmark-mark" aria-hidden="true">MH</span>
+          <span>Mikhail Aqeela Hassan</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="page2.html">Page 2</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-pressed="false"
+            aria-label="Switch to light stone theme"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span id="theme-label">Light</span>
+          </button>
+
+          <button
+            type="button"
+            id="menu-toggle"
+            class="icon-btn menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open navigation menu"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <span>Menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav" class="mobile-drawer" hidden>
+        <nav aria-label="Mobile navigation">
+          <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="page2.html">Page 2 (Archive)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div>
+            <p class="hero-kicker">
+              <span class="mono-index">00</span>
+              <span>SMK IDN Boarding School student · Open to internships &amp; junior roles</span>
+            </p>
+            <h1 id="hero-heading" class="hero-title">
+              Aspiring full-stack web developer learning by shipping.
+            </h1>
+            <p class="hero-lead">
+              I am Mikhail Aqeela Hassan. Right now I build responsive websites with HTML, CSS, and JavaScript while working my way toward full-stack web development.
+            </p>
+            <div class="btn-row">
+              <a href="#work" class="btn btn-primary">View projects &amp; repos</a>
+              <a href="#contact" class="btn btn-secondary">Contact me</a>
+            </div>
+            <div class="hero-meta-links">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/inimikhail15-blip" class="text-link">GitHub</a>
+              <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/mikhail-undefined-05a9b8430/" class="text-link">LinkedIn</a>
+              <a target="_blank" rel="noopener noreferrer" href="https://wa.me/6285177581380" class="text-link">WhatsApp</a>
+              <a href="page2.html" class="text-link">Page 2 (Archive)</a>
+            </div>
+          </div>
+
+          <figure class="mascot-plate">
+            <img
+              src="./images/Dr.Doom.png"
+              width="1152"
+              height="2048"
+              fetchpriority="high"
+              alt="Tabby cat dressed as Dr. Doom in a dark green hooded cloak with brass clasps and an armored gauntlet"
+            />
+            <figcaption class="mascot-caption">
+              <span>MASCOT · DR. DOOM CAT</span>
+              <span>FIG. 01</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="work" class="section" aria-labelledby="work-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="section-header" style="margin-bottom: 0;">
+              <span class="mono-index">01</span>
+              <h2 id="work-heading" class="section-title">Projects &amp; GitHub Index</h2>
+              <p class="section-desc">
+                Live public repositories pulled from GitHub, paired with open slots for upcoming class and personal builds.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter projects">
+              <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-filter="github" aria-pressed="false">GitHub Repos</button>
+              <button type="button" class="filter-btn" data-filter="slots" aria-pressed="false">Upcoming Slots</button>
+            </div>
+          </div>
+
+          <article class="featured-work">
+            <div>
+              <p class="meta-text" style="margin-bottom: 8px;">FEATURED BUILD · LIVE IN THIS REPO</p>
+              <h3>Personal Portfolio (v2 Doom Edition)</h3>
+              <p>
+                Rebuilt from a basic HTML/CSS starter into a responsive multi-page portfolio with keyboard navigation, WCAG AA dark/light themes, live GitHub repository fetching, and a WhatsApp inquiry composer.
+              </p>
+              <div class="tag-row">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Vanilla JS</span>
+              </div>
+            </div>
+            <div class="featured-actions">
+              <button type="button" id="open-notes-btn" class="btn btn-secondary btn-sm">Build notes</button>
+              <a href="page2.html" class="btn btn-primary btn-sm">Open Page 2</a>
+            </div>
+          </article>
+
+          <div id="repo-state" class="state-box" aria-live="polite">
+            <div>
+              <p id="repo-state-title" class="state-label">Loading public repositories...</p>
+              <p id="repo-state-desc" class="meta-text">Checking github.com/inimikhail15-blip</p>
+            </div>
+            <button type="button" id="repo-retry" class="btn btn-secondary btn-sm" hidden>Retry fetch</button>
+          </div>
+
+          <div id="work-grid" class="work-grid">
+            <article class="work-card" data-category="slots" data-slot="placeholder">
+              <div>
+                <div class="work-card-head">
+                  <h3>[REAL DATA] Project Slot 01</h3>
+                  <span class="tag">Coming soon</span>
+                </div>
+                <p>
+                  Reserved for Mikhail's next web project (for example: a school assignment or interactive JavaScript mini-app) once published.
+                </p>
+              </div>
+              <div class="work-card-foot">
+                <span class="meta-text">Status: Placeholder</span>
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/inimikhail15-blip" class="text-link">Watch GitHub</a>
+              </div>
+            </article>
+
+            <article class="work-card" data-category="slots" data-slot="placeholder">
+              <div>
+                <div class="work-card-head">
+                  <h3>[REAL DATA] Project Slot 02</h3>
+                  <span class="tag">Coming soon</span>
+                </div>
+                <p>
+                  Reserved for a full-stack practice project connecting a frontend form or dashboard to a real backend API and database.
+                </p>
+              </div>
+              <div class="work-card-foot">
+                <span class="meta-text">Status: Placeholder</span>
+                <a href="page2.html" class="text-link">See v1 archive</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-heading">
+        <div class="container skills-layout">
+          <div>
+            <span class="mono-index">02</span>
+            <h2 id="skills-heading" class="section-title" style="margin-top: 8px;">Core Skills &amp; Practice</h2>
+            <p class="skills-intro">
+              Currently focused on writing clean fundamentals first before layering frameworks and backend services on top.
+            </p>
+          </div>
+
+          <ol class="spec-list">
+            <li class="spec-row">
+              <span class="mono-index">01</span>
+              <span class="spec-name">HTML5</span>
+              <span class="spec-detail">Semantic page landmarks, accessible form labels, tables, and responsive media sizing.</span>
+            </li>
+            <li class="spec-row">
+              <span class="mono-index">02</span>
+              <span class="spec-name">CSS3</span>
+              <span class="spec-detail">Flexbox, CSS Grid, custom properties, fluid typography, and mobile-first breakpoints.</span>
+            </li>
+            <li class="spec-row">
+              <span class="mono-index">03</span>
+              <span class="spec-name">JavaScript</span>
+              <span class="spec-detail">DOM state, fetch API error handling, accessible dialogs, and client-side form validation.</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="education" class="section" aria-labelledby="edu-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="mono-index">03</span>
+            <h2 id="edu-heading" class="section-title">Education</h2>
+            <p class="section-desc">Academic path leading up to vocational software training.</p>
+          </div>
+
+          <ol class="edu-ledger">
+            <li class="edu-item edu-item--current">
+              <span class="edu-level">03 · CURRENT</span>
+              <h3 class="edu-school">SMK IDN Boarding School</h3>
+              <p class="edu-note">Vocational high school focusing on practical web development and technology.</p>
+            </li>
+            <li class="edu-item">
+              <span class="edu-level">02 · JUNIOR HIGH</span>
+              <h3 class="edu-school">EL-Rasyad Islamic Junior High School</h3>
+              <p class="edu-note">Completed middle school education.</p>
+            </li>
+            <li class="edu-item">
+              <span class="edu-level">01 · ELEMENTARY</span>
+              <h3 class="edu-school">SD Bunaya Islamic School</h3>
+              <p class="edu-note">Completed primary school education.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-heading">
+        <div class="container contact-grid">
+          <div>
+            <span class="mono-index">04</span>
+            <h2 id="contact-heading" class="section-title" style="margin-top: 8px;">Get in Touch</h2>
+            <p class="section-desc" style="margin-top: 10px;">
+              Looking for an intern or junior web developer? Reach out directly on WhatsApp, LinkedIn, or GitHub.
+            </p>
+
+            <ul class="channel-list">
+              <li class="channel-item">
+                <div>
+                  <span class="channel-label">WHATSAPP</span>
+                  <span class="channel-value">+62 851-7758-1380</span>
+                </div>
+                <div class="btn-row">
+                  <button type="button" id="copy-wa-btn" class="btn btn-secondary btn-sm">Copy number</button>
+                  <a target="_blank" rel="noopener noreferrer" href="https://wa.me/6285177581380" class="btn btn-primary btn-sm">Chat</a>
+                </div>
+              </li>
+              <li class="channel-item">
+                <div>
+                  <span class="channel-label">GITHUB</span>
+                  <span class="channel-value">@inimikhail15-blip</span>
+                </div>
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/inimikhail15-blip" class="text-link">Open profile</a>
+              </li>
+              <li class="channel-item">
+                <div>
+                  <span class="channel-label">LINKEDIN</span>
+                  <span class="channel-value">Mikhail Aqeela Hassan</span>
+                </div>
+                <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/mikhail-undefined-05a9b8430/" class="text-link">Open profile</a>
+              </li>
+            </ul>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+
+            <div class="field">
+              <label for="sender-name">Your name</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                autocomplete="name"
+                placeholder="Your Name"
+                required
+              />
+              <span id="sender-name-error" class="field-error" hidden></span>
+            </div>
+
+            <div class="field">
+              <label for="sender-topic">Topic (internship, project, or hello)</label>
+              <input
+                type="text"
+                id="sender-topic"
+                name="topic"
+                placeholder="Internship opportunity"
+                required
+              />
+              <span id="sender-topic-error" class="field-error" hidden></span>
+            </div>
+
+            <div class="field">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Drop your message here..."
+                required
+              ></textarea>
+              <span id="sender-message-error" class="field-error" hidden></span>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn btn-primary">Send via WhatsApp</button>
+              <button type="button" id="copy-msg-btn" class="btn btn-secondary">Copy message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="meta-text">&copy; 2026 Mikhail Aqeela Hassan. Built with plain HTML, CSS, and JS.</p>
+        <div class="footer-links">
+          <a target="_blank" rel="noopener noreferrer" href="https://github.com/inimikhail15-blip" class="text-link">GitHub</a>
+          <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/mikhail-undefined-05a9b8430/" class="text-link">LinkedIn</a>
+          <a href="page2.html" class="text-link">Page 2 (Easter egg archive)</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="notes-dialog" class="zine-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <div>
+          <span class="mono-index">BUILD NOTES</span>
+          <h2 id="dialog-title" style="font-size: 1.375rem; margin-top: 4px;">What changed from v1</h2>
+        </div>
+        <button type="button" id="close-notes-btn" class="icon-btn" aria-label="Close build notes">Close</button>
+      </div>
+      <div class="dialog-body">
+        <p>The first version of this portfolio had bright orange/cyan test blocks, a raw table, and an empty Page 2.</p>
+        <p>This update organizes the site around the Dr. Doom cat artwork (Dr.Doom.png) with brushed iron and cloak emerald tones, responsive breakpoints, WCAG AA contrast in dark and light modes, live GitHub repository loading, and moves the original jokes into Page 2.</p>
+      </div>
+    </dialog>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
